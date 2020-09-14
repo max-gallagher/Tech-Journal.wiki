@@ -1,0 +1,1 @@
+ Hexadecimal notation is a base 16 data type that contains 0-9 and A-F (16 characters) that is often used to show data in a smaller easier to understand way than binary.  
