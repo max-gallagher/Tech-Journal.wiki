@@ -1,0 +1,1 @@
+ASCII is a 7-bit data type that is able to represent letters, numbers, punctuation, and control characters. ASCII stands for American Standard Code for Information Interchange. 
