@@ -1,0 +1,1 @@
+Binary notation is a base 2 data type that contains 1s and 0s where each 1 equals a 	different power of 2. 
