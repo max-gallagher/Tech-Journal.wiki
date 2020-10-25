@@ -12,6 +12,9 @@
 **Upsides of 64 bit system over a 32 bit system**
 
 -Can use much more RAM compared to a 32 bit system (2,048 GB vs 4 GB)
+
 -Can processes twice as many bits at a time
+
 -As stated earlier they can run both 32 bit and 64 bit programs
+
 -Protects the operating system kernel
