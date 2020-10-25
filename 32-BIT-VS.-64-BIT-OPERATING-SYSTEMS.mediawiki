@@ -9,7 +9,7 @@
 -64 bit systems are reverse compatible meaning that they can work with 32 bit programs while 32 bit systems can not work with 64 bit programs.
 
 
-**Upsides of 64 bit system over a 32 bit system**
+       Upsides of 64 bit system over a 32 bit system
 
 -Can use much more RAM compared to a 32 bit system (2,048 GB vs 4 GB)
 
