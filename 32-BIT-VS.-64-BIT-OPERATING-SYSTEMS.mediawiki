@@ -1,4 +1,4 @@
--A system can either be 32 bit or 64 bit
+-A system can either be 32 bit or 64 bit;
 -This is determined by the computers processor 
 -Some programs require 64 bit operating systems because they need to use multiple cores which puts more strain on the processor and makes it completely incompatible with many processors
 -Some examples of programs that are better when running 64 bit systems are video editing and image rendering programs 
