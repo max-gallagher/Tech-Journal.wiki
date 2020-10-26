@@ -1,0 +1,1 @@
+Microsoft Paint of Snipping Tool graphics file
