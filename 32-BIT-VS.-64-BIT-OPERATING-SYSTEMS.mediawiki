@@ -1,3 +1,5 @@
+    32 BIT VS. 64 BIT OPERATING SYSTEMS
+
 -A system can either be 32 bit or 64 bit.
 
 -This is determined by the computers processor.
