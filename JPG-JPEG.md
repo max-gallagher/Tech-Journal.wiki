@@ -1,0 +1,1 @@
+Joint Photographic Expers Group graphics file
