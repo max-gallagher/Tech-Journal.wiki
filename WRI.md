@@ -1,0 +1,1 @@
+Microsoft WordPad file
