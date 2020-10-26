@@ -1,6 +1,4 @@
-    End Of Life Concerns
-    A hardware or software's end of life is when a vendor no longer supports the product or the end of its usefulness
-Consequences.
+    [[End Of Life Concerns]]
 
 -Once an operating system stops getting support from the vendor it stops getting updates making it more vulnerable to security threats.
 
