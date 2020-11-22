@@ -4,3 +4,5 @@ In this lab we learned about the different data types [[Binary]], [[Hex]], [[ASC
 [[Exploring Network Tools]]
 
 [[TCP-View and whois]]
+
+[[Securing Windows 10]]
