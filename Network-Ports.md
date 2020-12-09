@@ -1,4 +1,4 @@
-Network Ports
+Network Ports Lab
 **Filled-in table from Exercise 1**
 
 <pre>
