@@ -78,3 +78,10 @@
 ●	What is a chipset and what do they do?
 -	A chipset is a collection of chips on the motherboard which work along with the processor.
 -	Chipsets have several vital roles in the operation of a computer such as controlling the maximum amount of motherboard memory, the type of RAM the computer can use, how many USB ports are available, how many CPUs the motherboard can hold, and whether or not the motherboard supports the latest version of PCIe.
+
+
+The chapter portrays pipelines as a unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
+A downside to pipelining may be that depending on the process it may make the computer take longer to complete it instead of shorter
+
+Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
+I would benefit more from increasing the amount of RAM I have due to the fact that I do things like play high-end games and other extensive things that would be made worse without it. I also get frustrated when computers are slow so using disk storage would personally make using computers much more painful for me.
