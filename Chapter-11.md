@@ -1,11 +1,11 @@
-Design Overview 
+[[Design Overview]] 
 
-Computer System Design
+[[Computer System Design]]
 
-Motherboard and Associated Component Design
+[[Motherboard and Associated Component Design]]
 
-Storage Subsystem Design
+[[Storage Subsystem Design]]
 
-Storage Subsystem Design
+[[Storage Subsystem Design]]
 
-Guided Questions
+[[Guided Questions]]
