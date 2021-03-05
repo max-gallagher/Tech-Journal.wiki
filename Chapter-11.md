@@ -6,6 +6,6 @@
 
 [[Storage Subsystem Design]]
 
-[[Storage Subsystem Design]]
+[[Troubleshooting Overview]]
 
 [[Guided Questions]]
