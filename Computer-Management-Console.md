@@ -8,5 +8,4 @@
 
 -Some uses of the Computer Management Console are managing shared folders, drives, start and stop services, the ability to look at performance logs and system alerts, and access Device Manager to troubleshoot hardware problems
 
--
 
