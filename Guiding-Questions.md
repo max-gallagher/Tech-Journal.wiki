@@ -4,4 +4,4 @@
 
 2.Have you ever had to use the Recovery Console to boot your computer? If so, discuss your experience with the tool: Was it easy to use? Were you able to solve the problem?
 
--I have had to use the recovery console tool because of the fact that one time when I had to update my drivers something went wrong and my computer would not boot completely. For me, I would say that the tool was easy to use and it did solve my problem.
+- I have had to use the recovery console tool because of the fact that one time when I had to update my drivers something went wrong and my computer would not boot completely. For me, I would say that the tool was easy to use and it did solve my problem.
