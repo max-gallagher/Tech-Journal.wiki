@@ -8,8 +8,6 @@
 
 [[The TCP/IP Model]]
 
-[[Wireless Networks Overview]]
-
 [[Wireless Network Standards]]
 
 [[Bluetooth]]
