@@ -1,0 +1,1 @@
+Used for keyless entry to cars and buildings and interior doors, such as a fitness room in an apartment complex.
