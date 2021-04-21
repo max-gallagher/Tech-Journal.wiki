@@ -1,0 +1,1 @@
+A physical security device that should be used for key equipment such as servers, firewalls, switches, and data storage devices. Even with a locked room, it is important to disable unused ports on devices in case the room is compromised.
