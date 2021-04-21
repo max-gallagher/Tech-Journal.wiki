@@ -1,0 +1,1 @@
+A microcontroller chip on a motherboard used for hardware/software authentication. Stores information such as security certificates, passwords, and encryption keys.The TPM can also authenticate hardware devices. Applications can use TPM for file and folder encryption, local passwords, email, VPN/PKI authentication, and wireless authentication.
