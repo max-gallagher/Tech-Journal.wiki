@@ -1,0 +1,1 @@
+A lock that can prevent USB storage devices from being used in USB ports in order to prevent moving, transferring, and copying of files.
