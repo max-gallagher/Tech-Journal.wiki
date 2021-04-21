@@ -1,0 +1,1 @@
+A small ID-sized card that can store data, which can be encrypted, and that requires authorization for changing. A smart card can be swiped through a card reader or may interact wirelessly with a card reader. Smart cards are used in government IDs (with such information as medical/dental records), mobile phones as subscriber ID modules, driver’s licenses, and employee badges
