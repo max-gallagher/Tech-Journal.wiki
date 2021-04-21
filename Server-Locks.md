@@ -1,0 +1,1 @@
+A physical or electronic lock on a server cabinet that can provide monitoring and security for individual server cabinet doors.
