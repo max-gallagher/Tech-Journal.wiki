@@ -1,0 +1,1 @@
+A method of separating a nonsecure area from a secured area. This could be two doors with a guard, keypad, or some other security means on the second door. Useful in preventing unauthorized access and tailgating
