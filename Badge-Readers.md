@@ -1,0 +1,1 @@
+A device that can be contactless or that may require a swipe or insertion of an identification card to allow entry into a space.
