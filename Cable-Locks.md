@@ -1,0 +1,1 @@
+Used with devices in common areas such as libraries or lobby areas. Also used to secure laptops.
