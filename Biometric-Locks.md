@@ -1,0 +1,1 @@
+A lock that is operated using a physical trait such as a fingerprint, retina scan, hand scan, or facial recognition to allow access into a controlled space such as a research lab or network closet. 
