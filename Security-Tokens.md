@@ -1,0 +1,1 @@
+Also called an authentication token, USB token, hardware token, or software token. As a physical security option, this is a device that authorizes access to something.
