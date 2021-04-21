@@ -1,0 +1,1 @@
+Used to track assets and provide recovery options if a device is lost or stolen. Might include a remote data wiping service.
