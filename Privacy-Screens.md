@@ -1,0 +1,1 @@
+Also called a privacy filter; prevents shoulder surfing, in which someone looks over your shoulder to gain information from looking at your screen; allows viewing the screen clearly only if you are sitting directly in front of the monitor
