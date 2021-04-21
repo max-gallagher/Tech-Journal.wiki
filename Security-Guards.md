@@ -1,0 +1,1 @@
+A human who provides security by controlling access into a controlled space such as a network closet or server room.
