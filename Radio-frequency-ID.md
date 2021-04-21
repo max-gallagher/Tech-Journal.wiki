@@ -1,0 +1,1 @@
+A technology that allows automatic identification of people, objects, or animals. Uses an RFID tag that is read wirelessly by an RFID reader. Used in libraries and inventory systems and used for computers, hospital equipment, and locating lost pets or people.
