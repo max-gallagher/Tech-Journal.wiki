@@ -1,7 +1,13 @@
 [[Internet Security]]
 
-[[NAT/PAT]]
+[[Security Policy]]
 
-[[Remote Access To Network Devices]]
+[[Physical Security]]
 
-[[Wireless Network Security Overview (stop at 'MAC Address Filtering')]]
+[[Logical Security]] (skip the 'BIOS/UEFI' subsection)
+
+[[End-User Education]]
+
+[[Permissions]]
+
+[[Protecting The Operating System And Data]]
