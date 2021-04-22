@@ -1,0 +1,1 @@
+A worm is a type of malware that spreads to other devices and sometimes does nothing visible in order to avoid suspicion.
