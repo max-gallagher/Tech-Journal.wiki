@@ -1,0 +1,1 @@
+-Ransomware is a type of malware that stops you from accessing your device until you pay money(aka paying the ransom).
