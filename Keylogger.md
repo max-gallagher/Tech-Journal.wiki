@@ -1,0 +1,1 @@
+-A keylogger is a type of malware that records your keystrokes and uses them in order to gain passwords and other important things you may type.
