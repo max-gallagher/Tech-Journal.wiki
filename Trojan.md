@@ -1,0 +1,2 @@
+-A trojan is a type of malware that pretends to be a normal program but in reality, is malware that is trying to gain access to your device. 
+-Its name is a reference to the trojan horse because that's how it acts
