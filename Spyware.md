@@ -1,0 +1,1 @@
+Spyware is a type of malware that collects personal information without consent without you knowing. It does this by logging keystrokes, accessing saved documents, and recording internet browsing.
