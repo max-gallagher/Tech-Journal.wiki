@@ -1,0 +1,1 @@
+-A botnet is software that spreads from one hacked device to another and is controlled by someone else.
