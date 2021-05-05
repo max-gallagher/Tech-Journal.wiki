@@ -10,6 +10,4 @@
 
 [[Hard Drive Interfaces Overview]]
 
-[[Hard Drive Preparation Overview]]
-
 [[Fault Tolerance]]
