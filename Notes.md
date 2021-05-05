@@ -1,3 +1,4 @@
+[[Chapter 7]]
 [[Chapter 11]]
 [[Chapter 13]]
 [[Chapter 14]]
