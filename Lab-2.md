@@ -20,5 +20,21 @@ You can check to make sure you have external connectivity by running a ping comm
 
 **Promotion**
 
--
- gdsgdgdsg
+- time to configure our server to be the primary domain controller for our domain
+
+1. Create a new forest that uses the root domain name (in this case max.local)
+
+2. Set a password that will be used to recover the directory if needed.
+
+**DNS**
+
+After reboot DNS server should point back to its self
+
+Open DNS Manager through the Server Manager
+
+1. Find the forward lookup zone in the DNS Manager
+
+2. create a new host (A  or AAAA name) for the entry under max.local
+
+
+**Create Named Domain Users**
