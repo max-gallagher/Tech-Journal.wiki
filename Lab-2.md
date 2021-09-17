@@ -37,4 +37,11 @@ Open DNS Manager through the Server Manager
 2. create a new host (A  or AAAA name) for the entry under max.local
 
 
-**Create Named Domain Users**
+**Hpw to Create Named Domain Users**
+
+In the Active Directory Users and Computers windows go to users and create a new user
+
+From here put in the wanted information for the user
+
+If you want to add this user to a group right click the user and click add to a group (this can be used to make someone an admin account by adding them to the "Domain Admins" group
+
