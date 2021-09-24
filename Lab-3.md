@@ -38,5 +38,4 @@ EX) ssh max@dhcp01-max
 
 -The history | head -n x command shows you your most recent commands in the history vile (replace x with how many spots back yo uwant to check)
 
-- view .back_history 
--
+- view .back_history, this shows you your hidden history as well
